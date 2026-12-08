@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-08T02:16:14.461Z",
+  "slug": "flamingrabbit",
+  "name": "Flaming Rabbit",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Restaurants",
+    "niche": "restaurants",
+    "group": "Food & hospitality"
+  },
+  "contact": {
+    "phone": "+6433217265",
+    "email": "gm@flamingrabbit.nz",
+    "address": "3 Vernon Dr, Lincoln"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/443101262797664"
+  },
+  "about": {
+    "overview": "Behind the Flaming Rabbit smolders a story of a once regular threat about these parts - Fire! - and of the locals, who when the alarm was raised, pitched in to put it out.",
+    "tagline": "HOME | Flaming Rabbit",
+    "services": [
+      "THE SHORT STORY",
+      "Starters",
+      "Gold Card - $22",
+      "Main Fare",
+      "Desserts"
+    ]
+  },
+  "before": {
+    "url": "https://www.flamingrabbit.nz/",
+    "domain": "flamingrabbit.nz",
+    "finalUrl": "https://www.flamingrabbit.nz/",
+    "title": "HOME | Flaming Rabbit",
+    "pages": 6,
+    "score": 41,
+    "assessedAt": "2026-12-07T13:43:08.978Z",
+    "issues": [
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "stale-copyright",
+        "title": "Looks out of date",
+        "evidence": "Footer copyright reads 2022, 4 years ago."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/flaming-rabbit/",
+    "repoUrl": "https://github.com/tova-studio/flaming-rabbit",
+    "generator": "claude",
+    "accent": "#116dff",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-08T02:16:14.461Z"
+  }
+}
